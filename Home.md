@@ -120,34 +120,29 @@ Overview of the API endpoints used in the application, including:
 ## Future Features
 - **Feature 1: Event Reminders**
   - **Description**: Implement automated reminders for upcoming events.
-  - **Deadline**: Week 5
-  - **Assigned to**: Team Member A
+  - **Deadline**: Week 4
+  - **Assigned to**: 
 
 - **Feature 2: Enhanced Analytics Dashboard**
   - **Description**: Improve the analytics dashboard with more visualizations and insights.
-  - **Deadline**: Week 6
-  - **Assigned to**: Team Member B
+  - **Deadline**: Week 4
+  - **Assigned to**: 
 
 - **Feature 3: Mobile App Development**
   - **Description**: Create a mobile version of the app for iOS and Android.
   - **Deadline**: Month 3
-  - **Assigned to**: Team Member C
+  - **Assigned to**: 
 
 - **Feature 4: File Sharing Enhancements**
   - **Description**: Allow users to share files in different formats and sizes.
-  - **Deadline**: Month 2
-  - **Assigned to**: Team Member D
+  - **Deadline**: week 4
+  - **Assigned to**: 
 
-## Current Status
-- **Completed Tasks**:
-  - User authentication implemented and tested.
-  - Basic event management functionality is live.
-  - Initial participant management features are working.
 
 - **Upcoming Milestones**:
   - Finalize participant invitations by the end of Week 4.
-  - Launch beta testing for selected users by the end of Month 1.
-  - Complete analytics dashboard enhancements by Month 2.
+  - Launch beta testing for selected users by the end of week 4.
+  - Complete analytics dashboard enhancements by week 4.
 
 # Contributing
 
